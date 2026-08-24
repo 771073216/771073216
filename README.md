@@ -1,7 +1,7 @@
 ## Hi there 👋
 <picture>
-  <source src="https://github-readme-stats-771073216.vercel.app/api/top-langs/?username=771073216&layout=compact&exclude_repo=anywhere-mod,InstallerX-mod,vscode-unify-chat-provider-modified">
-  <img src="https://github-readme-stats-771073216.vercel.app/api/top-langs/?username=771073216&layout=compact&exclude_repo=anywhere-mod,InstallerX-mod,vscode-unify-chat-provider-modified">
+  <source src="https://github-readme-stats-771073216.vercel.app/api/top-langs/?username=771073216&layout=compact&exclude_repo=vscode-unify-chat-provider-modified">
+  <img src="https://github-readme-stats-771073216.vercel.app/api/top-langs/?username=771073216&layout=compact&exclude_repo=vscode-unify-chat-provider-modified">
 </picture>
 
 <!--
