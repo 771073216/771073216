@@ -1,7 +1,7 @@
 ## Hi there 👋
 <picture>
-  <source src="https://github-readme-stats-771073216.vercel.app/api/top-langs/?username=771073216&layout=compact">
-  <img src="https://github-readme-stats-771073216.vercel.app/api/top-langs/?username=771073216&layout=compact">
+  <source src="https://github-readme-stats-mkkz.vercel.app/api/top-langs/?username=771073216&layout=compact">
+  <img src="https://github-readme-stats-mkkz.vercel.app/api/top-langs/?username=771073216&layout=compact">
 </picture>
 
 <!--
